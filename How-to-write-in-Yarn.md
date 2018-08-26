@@ -44,5 +44,4 @@ Do you want cookies or candy?
 ```
 ## More information
 And that's pretty much the basics of writing in Yarn and giving choices! If you want to do more, read the Yarn Spinner documentation:
-- Yarn Spinner: using if/else and variables
-- Yarn Spinner: advanced features
+- [Yarn Spinner documentation: using if/else, variables, and other advanced features](https://github.com/thesecretlab/YarnSpinner/blob/master/Documentation/YarnSpinner-Dialogue/Advanced-Dialogue-Usage.md)
