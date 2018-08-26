@@ -12,7 +12,7 @@ Do you want cookies or candy?
 [[I choose cookies.|Cookies]]
 [[I choose candy.|Candy]]
 ```
-IMPORTANT NOTE: By design, Yarn only shows node options at the very end of the node, after all the dialogue is finished.
+> IMPORTANT NOTE: By design, Yarn only shows node options _at the very end of the node, after all the dialogue is finished._
 
 You can also make players choose a **shortcut option** by putting ``->`` before each option.
 
