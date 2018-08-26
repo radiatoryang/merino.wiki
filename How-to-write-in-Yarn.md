@@ -14,7 +14,7 @@ Do you want cookies or candy?
 ```
 > IMPORTANT NOTE: By design, Yarn only shows node options _at the very end of the node, after all the dialogue is finished._
 
-You can also make players choose a **shortcut option** by putting ``->`` before each option.
+You can also make players choose an option by putting ``->`` before each option. This is called a **shortcut option**.
 
 When you indent (by pressing [TAB]) on line(s) after a shortcut option, you can create a response or branch of dialogue _without creating another node_, which is why we call it a shortcut option. You can also nest another set of shortcut options inside another option.
 ```
