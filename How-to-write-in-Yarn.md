@@ -6,6 +6,7 @@ Robert: Hello world.
 Eddie: ... Who are you talking to?
 Robert: The world!
 ```
+## Node Options
 To make players choose between different nodes, you can use a **node option** like this: ``[[OptionLabel|NodeName]]``. So to make the player go to a node called "Cookies" or a node called "Candy", you would write:
 ```
 Do you want cookies or candy?
@@ -14,6 +15,7 @@ Do you want cookies or candy?
 ```
 > IMPORTANT NOTE: By design, Yarn only shows node options _at the very end of the node, after all the dialogue is finished._
 
+## Shortcut Options
 You can also make players choose an option by putting ``->`` before each option. This is called a **shortcut option**.
 
 When you indent (by pressing [TAB]) on line(s) after a shortcut option, you can create a response or branch of dialogue _without creating another node_, which is why we call it a shortcut option. You can also nest another set of shortcut options inside another option.
@@ -38,6 +40,7 @@ Do you want cookies or candy?
 -> I choose candy.
     [[Candy]]
 ```
+## More information
 And that's pretty much the basics of writing in Yarn and giving choices! If you want to do more, read the Yarn Spinner documentation:
 - Yarn Spinner: using if/else and variables
 - Yarn Spinner: advanced features
