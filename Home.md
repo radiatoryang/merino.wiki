@@ -2,6 +2,10 @@ Merino is a Unity Editor plugin that lets you write and test Yarn scripts from i
 
 Yarn is a narrative scripting language inspired by Twine. You can use it for talking to NPCs like in Night In The Woods, or you could [make a visual novel with Yarn](https://github.com/radiatoryang/ropework). It's good for any kind of branching story.
 
+- **NEW TO ALL THIS?** read about [how to write in Yarn](https://github.com/radiatoryang/merino/wiki/How-to-write-in-Yarn)
+- **USE YARN BEFORE?** read about Merino's features and design philosophy
+- **LOOKING FOR HELP WITH MERINO?** keep scrolling down...
+
 ## Merino interface
 (image)
 1. **File Bar.** This is where you can save files, make a new file, or load a file.
