@@ -23,6 +23,7 @@ Not-so-good things about Yarn:
      - can't validate or playtest scripts in the editor
      - can only display one node at a time
      - to edit a node you must (1) pan to the node in grid space and (2) double-click on it
+     - limited syntax highlighting, no autocomplete
 - needs a bigger community with more examples, tutorials, and documentation
 
 ## Designing Merino
