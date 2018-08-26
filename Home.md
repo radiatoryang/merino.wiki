@@ -2,30 +2,6 @@ Merino is a Unity Editor plugin that lets you write and test Yarn scripts from i
 
 Yarn is a narrative scripting language inspired by Twine. You can use it for talking to NPCs like in Night In The Woods, or you could [make a visual novel with Yarn](https://github.com/radiatoryang/ropework). It's good for any kind of branching story.
 
-## how Yarn works
-Every Yarn script file is made of chunks called **nodes** (like _passages_ in Twine), and the player can only read one node at a time. In each node you can show dialogue, run commands, or let players make a choice. Each line is a separate line of dialogue. Here's an example:
-```
-Robert: Hello world.
-Eddie: ... Who are you talking to?
-Robert: The world!
-```
-You can also make players choose an **option** by putting ``->`` before each option.
-```
-Do you want cookies or candy?
--> I choose cookies.
--> I choose candy.
--> I want both!!!
-```
-To make players choose between different nodes, use ``[[OptionLabel|Node]]``. So to make the player go to a node called "Cookies" or a node called "Candy", you would write:
-```
-Do you want cookies or candy?
-[[I choose cookies.|Cookies]]
-[[I choose candy.|Candy]]
-```
-And that's pretty much the basics! If you want to do more, read the Yarn Spinner documentation:
-- Yarn Spinner: if/else and variables
-- Yarn Spinner: advanced features
-
 ## Merino interface
 (image)
 1. **File Bar.** This is where you can save files, make a new file, or load a file.
