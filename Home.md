@@ -19,7 +19,7 @@ Yarn is a narrative scripting language inspired by Twine. You can use it for tal
 
 ## tech support / troubleshooting
 this is free open-source software, so obviously, it's going to be buggy sometimes
-- if Merino breaks or spams your console with errors, then:
+- if Merino breaks or spams your console with errors, then restart it:
      1. close the Merino tab
      2. reopen it from the Unity menu bar, **Window > Merino (Yarn Editor)**
 - to file a bug report, create a [GitHub Issue](https://github.com/radiatoryang/merino/issues), and make sure to include:
