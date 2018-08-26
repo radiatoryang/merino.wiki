@@ -3,10 +3,10 @@ Merino attempts to mix sensibilities from the original Yarn Editor, newer Yarn e
 If every tool makes an argument about a craft, then Merino argues game writing is about **typing a lot of words into a big textbox**. A big textbox most closely resembles workflows for writing novels, film scripts, wikis, and other documents, and it also lets you easily do essential writing operations like cut, copy, and paste.
 
 In contrast, I've seen a lot of Unity dialogue tools that, in my opinion, have bad design and assumptions. 
-- It is bad to require a separate node for each line of dialogue, and it is better to let authors decide how long a node should be. 
-- It is bad to force authors to fill-out a form with a dozen different boxes and fields, and it is better to annotate the line with a unique ID or hash to attach metadata (localization, voice over) in a separate process or file.
+- It is bad to require a separate node for each line of dialogue -- it is better to let authors decide how long a node should be. 
+- It is bad to force authors to fill a form with a dozen different boxes and fields -- it is better to annotate the line with a unique ID or hash to attach metadata (localization, voice over) in a separate process or file.
 - It is bad to ignore word processor design. 
-- It is bad to do what's easy for computers instead of what's easy for humans.
+- It is bad to do what's convenient for computers instead of what's convenient for humans.
 
 ## Why Yarn?
 
