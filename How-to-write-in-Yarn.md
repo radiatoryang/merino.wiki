@@ -33,7 +33,8 @@ Do you want cookies or candy?
      Sorry, we don't have any candy.
      It was bad candy anyway. It wasn't fresh.
 ```
-Shortcut options are very flexible. I like using them instead of node options, actually. If you type ``[[NodeName]]`` (with no ``OptionLabel``) then Yarn will jump to that node. That means you can use shortcut options like node options, except with more control and flexibility.
+## Shortcut Options as Node Options
+If you type ``[[NodeName]]`` (with no ``OptionLabel``) then Yarn will just jump to that node. That means you can use shortcut options like node options, except with more control and flexibility.
 ```
 Do you want cookies or candy?
 -> I choose cookies.
