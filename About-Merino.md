@@ -1,0 +1,32 @@
+Merino attempts to mix sensibilities from the original Yarn Editor, newer Yarn editor Jacquard, and writing tool Scrivener.
+
+If every tool makes an argument about a craft, then Merino argues game writing is about **typing a lot of words into a big textbox**. A big textbox most closely resembles workflows for writing novels, film scripts, and other documents, and it lets you easily do essential writing operations like cut, copy, and paste.
+
+In contrast, I've seen a lot of Unity dialogue tools that, in my opinion, have bad design and assumptions. 
+- It is bad to require a separate node for each line of dialogue, and it is better to let authors decide how long a node should be. 
+- It is bad to force authors to fill-out a form with a dozen different boxes and fields, and it is better to annotate the line with a unique ID or hash to attach metadata (localization, voice over) in a separate process or file.
+- It is bad to ignore word processor design. 
+- It is bad to do what's easy for computers instead of what's easy for humans.
+
+## Why Yarn?
+
+Good things about Yarn:
+- tested on a huge commercial product, Night In The Woods
+- closest thing to a "big textbox with chunks" ideal
+- takes lessons from Twine, the most common and accessible narrative design tool of the last decade
+- lightweight, easy for any experienced Unity developer to hook and built over
+- the shortcut option syntax works really well
+
+Not-so-good things about Yarn:
+- not good for complete beginners, doesn't make a complete game for the user
+- the original editor has barely been updated, and has severe workflow issues
+     - can't validate or playtest scripts in the editor
+     - can only display one node at a time
+     - to edit a node you must (1) pan to the node in grid space and (2) double-click on it
+- needs a bigger community with more examples, tutorials, and documentation
+
+## Designing Merino
+
+Merino tries to fix some of those not-so-good things about working with Yarn. Here's some of its design principles:
+- **Load and save via Yarn files.** Don't use Unity ScriptableObjects or Unity-only assets or Unity-specific features.
+- 
