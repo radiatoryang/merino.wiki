@@ -1,6 +1,6 @@
 Merino attempts to mix sensibilities from the original Yarn Editor, newer Yarn editor Jacquard, and writing tool Scrivener.
 
-If every tool makes an argument about a craft, then Merino argues game writing is about **typing a lot of words into a big textbox**. A big textbox most closely resembles workflows for writing novels, film scripts, and other documents, and it lets you easily do essential writing operations like cut, copy, and paste.
+If every tool makes an argument about a craft, then Merino argues game writing is about **typing a lot of words into a big textbox**. A big textbox most closely resembles workflows for writing novels, film scripts, wikis, and other documents, and it also lets you easily do essential writing operations like cut, copy, and paste.
 
 In contrast, I've seen a lot of Unity dialogue tools that, in my opinion, have bad design and assumptions. 
 - It is bad to require a separate node for each line of dialogue, and it is better to let authors decide how long a node should be. 
