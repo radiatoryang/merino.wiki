@@ -10,9 +10,12 @@ Yarn is a narrative scripting language inspired by Twine. You can use it for tal
 (image)
 1. **File Bar.** This is where you can save files, make a new file, or load a file.
      - if you left-click on a .yarn.txt file in the Project tab, Merino will open it
-2. **Node List.** Select a node to edit, or select multiple nodes if you SHIFT+CLICK or CTRL+CLICK (CMD+CLICK on Mac). You can also create new nodes by pressing "+ NEW NODE", or search for nodes by name. You can also rename nodes by left-clicking on an already selected node.
+2. **Node List.** Select a node to edit, or select multiple nodes if you SHIFT+CLICK or CTRL+CLICK (CMD+CLICK on Mac). TYou can also search for nodes by name.
+     - Create new nodes by pressing "+ NEW NODE"
+     - Rename nodes by left-clicking on an already selected node
 3. **Node Edit.** Main writing area. This is where the magic happens! Write dialogue, logic, and commands here.
 4. **Playtest Preview.** When you playtest a node, Merino will use Yarn Spinner to display text and options here. (Note that Yarn commands will not be executed; this is just a preview.)
+     - If your Yarn script has an error, the preview will fail. Look in the Console tab for information.
 
 ## tech support / troubleshooting
 this is free open-source software, so obviously, it's going to be buggy sometimes
