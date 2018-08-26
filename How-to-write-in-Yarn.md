@@ -29,7 +29,7 @@ Do you want cookies or candy?
      Sorry, we don't have any candy.
      It was bad candy anyway. It wasn't fresh.
 ```
-Shortcut options are very flexible. I like using them instead of node options, actually. If you type ``[[NodeName]]`` (with no ``OptionLabel``) then Yarn will instantly jump to that node.
+Shortcut options are very flexible. I like using them instead of node options, actually. If you type ``[[NodeName]]`` (with no ``OptionLabel``) then Yarn will jump to that node.
 ```
 Do you want cookies or candy?
 -> I choose cookies.
