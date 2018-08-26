@@ -8,8 +8,10 @@ In contrast, I've seen a lot of Unity dialogue tools that, in my opinion, have b
 - It is bad to ignore word processor design. 
 - It is bad to do what's convenient for computers instead of what's convenient for humans.
 
-## Why Yarn?
+## Why Merino?
+[Merino wool](https://en.wikipedia.org/wiki/Merino) is one of the softest and most popular yarn varieties in the world.
 
+## Why Yarn?
 Good things about Yarn:
 - tested on a huge commercial product, Night In The Woods
 - closest thing to a "big textbox with chunks" ideal
