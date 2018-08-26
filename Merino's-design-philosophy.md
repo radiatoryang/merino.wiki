@@ -31,5 +31,7 @@ Not-so-good things about Yarn:
 ## Designing Merino
 
 Merino tries to fix some of those not-so-good things about working with Yarn. Here's some of its design principles:
+- **Big text box.** Enough said.
+- **Avoid relying on node map / grid view.** Imagine Unity didn't have a hierarchy tab.
 - **Load and save via Yarn files.** Don't use Unity ScriptableObjects or Unity-only assets or Unity-specific features.
-- 
+- **Support most basic text editor operations** like cut, copy, paste, indent, syntax highlighting. This was surprisingly painful to implement in the Unity Editor. 
