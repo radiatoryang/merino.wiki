@@ -17,20 +17,20 @@ Do you want cookies or candy?
 ## Shortcut Options
 You can also make players choose an option by putting ``->`` before each option. This is called a **shortcut option**.
 
-When you indent (by pressing [TAB]) on line(s) after a shortcut option, you can create a response or branch of dialogue _without creating another node_, which is why we call it a shortcut option. 
+When you indent (press `[TAB]`) after a shortcut option, those indented lines become a response / branch of dialogue. This is faster and more convenient than creating another node, which is why we call it a shortcut option.
 
-You can also nest another set of shortcut options after another shortcut option, like with the "Fresh baked cookies" and "Chocolate chip cookies" choices below:
+You can also nest another set of options after each one. Notice how picking "I choose cookies" will lead the player to another set of options, "Fresh baked cookies" and "Chocolate chip cookies":
 ```
 Do you want cookies or candy?
+-> I choose candy.
+     Sorry, we don't have any candy.
+     It was bad candy anyway. It wasn't fresh.
 -> I choose cookies.
      What kind of cookies do you want?
      -> Fresh baked cookies.
           Are you saying my cookies aren't fresh?
      -> Chocolate chip cookies.
           No chocolate chip. Don't be so basic.
--> I choose candy.
-     Sorry, we don't have any candy.
-     It was bad candy anyway. It wasn't fresh.
 ```
 ## Shortcut Options as Node Options
 If you type ``[[NodeName]]`` (with no ``OptionLabel``) then Yarn will just jump to that node. That means you can use shortcut options like node options, except with more control and flexibility.
