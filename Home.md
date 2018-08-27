@@ -10,6 +10,7 @@ Yarn is a narrative scripting language inspired by [Twine](http://twinery.org/).
 if Merino breaks or spams your console with errors, then restart it:
 1. close the Merino tab
 2. reopen it from the Unity menu bar, **Window > Merino (Yarn Editor)**
+
 to file a bug report, create a [GitHub Issue](https://github.com/radiatoryang/merino/issues), and make sure to include:
      - your operating system and Unity Editor version
      - what you were trying to do / how to reproduce the bug
