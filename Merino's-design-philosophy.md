@@ -29,6 +29,7 @@ Not-so-good things about Yarn:
      - to edit a node you must (1) pan to the node in grid space and (2) double-click on it
      - limited syntax highlighting, no autocomplete
      - I only know Unity C# so I can't contribute code to it lol
+     - (this isn't meant to blame the original developers! it's OK to move on to other projects! at the same time, I felt like I needed something new)
 - needs a bigger community with more examples, tutorials, and documentation
 
 ## Designing Merino
