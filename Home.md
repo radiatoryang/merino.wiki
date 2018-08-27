@@ -6,6 +6,15 @@ Yarn is a narrative scripting language inspired by [Twine](http://twinery.org/).
 - **WHY USE MERINO?** read [Merino's design philosophy](https://github.com/radiatoryang/merino/wiki/Merino's-design-philosophy)
 - **LOOKING FOR HELP WITH MERINO?** keep scrolling down...
 
+## tech support / troubleshooting
+if Merino breaks or spams your console with errors, then restart it:
+1. close the Merino tab
+2. reopen it from the Unity menu bar, **Window > Merino (Yarn Editor)**
+to file a bug report, create a [GitHub Issue](https://github.com/radiatoryang/merino/issues), and make sure to include:
+     - your operating system and Unity Editor version
+     - what you were trying to do / how to reproduce the bug
+     - the bad thing(s) that happen, any console messages or editor logs or screenshots
+
 ## Merino interface help
 ![Merino diagram](https://raw.githubusercontent.com/radiatoryang/merino/master/merino_diagram.png)
 1. **File Bar.** This is where you can save files, make a new file, or load a file.
@@ -22,14 +31,3 @@ Yarn is a narrative scripting language inspired by [Twine](http://twinery.org/).
      - `CloseOnEnd toggle:` end the playtest session if you reach the end of dialogue
      - `Close button:` end the playtest session
      - if your Yarn script has an error, the preview will fail. Look in the Console tab for information.
-
-## tech support / troubleshooting
-this is free open-source software, so obviously, it's going to be buggy sometimes
-- if Merino breaks or spams your console with errors, then restart it:
-     1. close the Merino tab
-     2. reopen it from the Unity menu bar, **Window > Merino (Yarn Editor)**
-- to file a bug report, create a [GitHub Issue](https://github.com/radiatoryang/merino/issues), and make sure to include:
-     - your operating system
-     - what you were trying to do / how to reproduce the bug
-     - the bad thing(s) that happen
-     - any screenshots
