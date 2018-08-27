@@ -1,4 +1,4 @@
-<img src=https://raw.githubusercontent.com/radiatoryang/merino/master/merino_example.png> 
+<img width=50% align=right src=https://raw.githubusercontent.com/radiatoryang/merino/master/merino_example.png> 
 
 Merino is a Unity Editor plugin that lets you write and test Yarn scripts from inside the editor.
 
