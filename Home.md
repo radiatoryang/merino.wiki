@@ -15,6 +15,8 @@ Yarn is a narrative scripting language inspired by Twine. You can use it for tal
      - Rename nodes by left-clicking on an already selected node
 3. **Node Edit.** Main writing area. This is where the magic happens! Write dialogue, logic, and commands here.
 4. **Playtest Preview.** When you playtest a node, Merino will use Yarn Spinner to display text and options here. (Note that Yarn commands will not be executed; this is just a preview.)
+     - the toolbar will tell you the current node you're playtesting; if you click on the "node: [nodeName]" button then Merino will display that node in the Node Edit pane
+     - to quit the playtest early, press the Stop button
      - If your Yarn script has an error, the preview will fail. Look in the Console tab for information.
 
 ## tech support / troubleshooting
