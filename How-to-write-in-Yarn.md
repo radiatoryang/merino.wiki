@@ -1,14 +1,12 @@
 ## Nodes and Lines
-Every Yarn script file (.yarn.txt file) is made of chunks called **nodes** (like _passages_ in Twine). The player can only read one node at a time. 
-
-In each node you can show dialogue, run commands, or let players make a choice. Each **line** is like a separate line of dialogue:
+Every Yarn script file (.yarn.txt file) is made of chunks called **nodes** (like _passages_ in Twine). The player can only read one node at a time. Each **line** is like a separate line of dialogue:
 ```
 Robert: Hello world.
 Eddie: ... Who are you talking to?
 Robert: The world!
 ```
 ## Node Options
-To make players choose between different nodes, you can use a **node option** like this: ``[[OptionLabel|NodeName]]``. So to make the player go to a node called "Cookies" or a node called "Candy", you would write:
+To make players choose between going to different nodes, you can use a **node option** like this: ``[[OptionLabel|NodeName]]``. So to make the player go to a node called "Cookies" or a node called "Candy", you would write:
 ```
 Do you want cookies or candy?
 [[I choose cookies.|Cookies]]
