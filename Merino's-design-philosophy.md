@@ -1,3 +1,5 @@
+![Merino diagram](https://raw.githubusercontent.com/radiatoryang/merino/master/merino_example.png)
+
 Merino attempts to mix sensibilities from the original Yarn Editor, newer Yarn editor Jacquard, and writing tool Scrivener.
 
 If every tool makes an argument about a craft, then Merino argues game writing is about **typing a lot of words into a big textbox**. A big textbox most closely resembles workflows for writing novels, film scripts, wikis, and other documents, and it also lets you easily do essential writing operations like cut, copy, and paste.
