@@ -12,7 +12,7 @@ Do you want cookies or candy?
 [[I choose cookies.|Cookies]]
 [[I choose candy.|Candy]]
 ```
-> IMPORTANT NOTE: By design, Yarn only shows node options _at the very end of the node, after all the dialogue is finished._
+> IMPORTANT NOTE: By design, Yarn Spinner only shows node options to the player _at the very end of the node, after all the dialogue is finished._
 
 ## Shortcut Options
 You can also make players choose an option by putting ``->`` before each option. This is called a **shortcut option**.
