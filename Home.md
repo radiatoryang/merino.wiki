@@ -12,9 +12,9 @@ if Merino breaks or spams your console with errors, then restart it:
 2. reopen it from the Unity menu bar, **Window > Merino (Yarn Editor)**
 
 to file a bug report, create a [GitHub Issue](https://github.com/radiatoryang/merino/issues), and make sure to include:
-     - your operating system and Unity Editor version
-     - what you were trying to do / how to reproduce the bug
-     - the bad thing(s) that happen, any console messages or editor logs or screenshots
+- your operating system and Unity Editor version
+- what you were trying to do / how to reproduce the bug
+- the bad thing(s) that happen, any console messages or editor logs or screenshots
 
 ## Merino interface help
 ![Merino diagram](https://raw.githubusercontent.com/radiatoryang/merino/master/merino_diagram.png)
