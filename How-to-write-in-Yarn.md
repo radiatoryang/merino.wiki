@@ -19,7 +19,7 @@ You can also make players choose an option by putting ``->`` before each option.
 
 When you indent (press `[TAB]`) after a shortcut option, those indented lines become a response / branch of dialogue. This is faster and more convenient than creating another node, which is why we call it a shortcut option.
 
-You can also nest another set of options after each one. Notice how picking "I choose cookies" will lead the player to another set of options, "Fresh baked cookies" and "Chocolate chip cookies":
+You can also nest another set of options after each option. Notice how picking "I choose cookies" will lead the player to another set of options, "Fresh baked cookies" and "Chocolate chip cookies":
 ```
 Do you want cookies or candy?
 -> I choose candy.
@@ -32,6 +32,8 @@ Do you want cookies or candy?
      -> Chocolate chip cookies.
           No chocolate chip. Don't be so basic.
 ```
+With shortcut options, you can quickly create dozens of choices, or even a hundred branches, all within a single node.
+
 ## Shortcut Options as Node Options
 If you type ``[[NodeName]]`` (with no ``OptionLabel``) then Yarn will just jump to that node. That means you can use shortcut options like node options, except with more control and flexibility.
 ```
