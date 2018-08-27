@@ -25,5 +25,5 @@ this is free open-source software, so obviously, it's going to be buggy sometime
 - to file a bug report, create a [GitHub Issue](https://github.com/radiatoryang/merino/issues), and make sure to include:
      - your operating system
      - what you were trying to do / how to reproduce the bug
-     - what happens
+     - the bad thing(s) that happen
      - any screenshots
