@@ -1,5 +1,5 @@
 ## Nodes and Lines
-Every Yarn script file (.yarn.txt file) is made of chunks called **nodes** (like _passages_ in Twine). The player can only read one node at a time. Each **line** is like a separate line of dialogue:
+Yarn files (.yarn.txt) are text files made of chunks called **nodes** (like _passages_ in Twine). Each **line** of the node is like a separate line of dialogue. The player reads one node at a time, one line at a time.
 ```
 Robert: Hello world.
 Eddie: ... Who are you talking to?
