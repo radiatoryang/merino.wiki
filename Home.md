@@ -6,11 +6,11 @@ Yarn is a narrative scripting language inspired by Twine. You can use it for tal
 - **WHY USE MERINO?** read [Merino's design philosophy](https://github.com/radiatoryang/merino/wiki/Merino's-design-philosophy)
 - **LOOKING FOR HELP WITH MERINO?** keep scrolling down...
 
-## Merino interface
+## Merino interface help
 ![Merino diagram](https://raw.githubusercontent.com/radiatoryang/merino/master/merino_diagram.png)
 1. **File Bar.** This is where you can save files, make a new file, or load a file.
      - if you left-click on a .yarn.txt file in the Project tab, Merino will open it
-2. **Node Select List.** Select a node to edit, or select multiple nodes if you SHIFT+CLICK or CTRL+CLICK (CMD+CLICK on Mac). TYou can also search for nodes by name.
+2. **Node Select List.** Select a node to edit, or select multiple nodes if you SHIFT+CLICK or CTRL+CLICK (CMD+CLICK on Mac). You can also search for nodes by name.
      - Create new nodes by pressing "+ NEW NODE" button
      - Rename nodes by left-clicking on an already selected node
 3. **Node Edit.** Main writing area. This is where the magic happens! Write dialogue, logic, and commands here.
