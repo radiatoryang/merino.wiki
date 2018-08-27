@@ -4,6 +4,7 @@ Yarn files (files ending with `.yarn.txt`) are text files made of chunks called 
 Robert: Hello world.
 Eddie: ... Who are you talking to?
 Robert: The world!
+World: Hey Robert.
 ```
 ## Node Options
 To make players choose between going to different nodes, you can use a **node option** like this: ``[[OptionLabel|NodeName]]``. So to make the player go to a node called "Cookies" or a node called "Candy", you would write:
