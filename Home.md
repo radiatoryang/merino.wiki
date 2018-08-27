@@ -9,18 +9,18 @@ Yarn is a narrative scripting language inspired by [Twine](http://twinery.org/).
 ## Merino interface help
 ![Merino diagram](https://raw.githubusercontent.com/radiatoryang/merino/master/merino_diagram.png)
 1. **File Bar.** This is where you can save files, make a new file, or load a file.
-     - if you left-click on a .yarn.txt file in the Project tab, Merino will open it
+     - if you select a .yarn.txt file in the Project tab, Merino will load it
 2. **Node Select List.** Select a node to edit, or select multiple nodes if you SHIFT+CLICK or CTRL+CLICK (CMD+CLICK on Mac). You can also search for nodes by name.
-     - Create new nodes by pressing "+ NEW NODE" button
+     - `+ New Node button:` adds a new node to the Yarn file
      - Rename nodes by left-clicking on an already selected node
 3. **Node Edit.** Main writing area. This is where the magic happens! Write dialogue, logic, and commands here.
      - for help with writing Yarn scripts, see ["How to write in Yarn"](https://github.com/radiatoryang/merino/wiki/How-to-write-in-Yarn)
 4. **Playtest Preview.** When you playtest a node, Merino will use Yarn Spinner to display text and options here. (Note that Yarn commands will not be executed; this is just a preview.)
-     - Node dropdown: shows current node, lets you jump to another node
-     - View Source button: opens current node in the Node Edit pane
-     - AutoAdvance toggle: fast-forward through dialogue, but pause at choices
-     - CloseOnEnd toggle: end the playtest session if you reach the end of dialogue
-     - Close button: end the playtest session
+     - `Node dropdown:` shows current node, lets you jump to another node
+     - `View Source button:` opens current node in the Node Edit pane
+     - `AutoAdvance toggle:` fast-forward through dialogue, but pause at choices
+     - `CloseOnEnd toggle:` end the playtest session if you reach the end of dialogue
+     - `Close button:` end the playtest session
      - if your Yarn script has an error, the preview will fail. Look in the Console tab for information.
 
 ## tech support / troubleshooting
