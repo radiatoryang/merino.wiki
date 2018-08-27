@@ -14,10 +14,14 @@ Yarn is a narrative scripting language inspired by [Twine](http://twinery.org/).
      - Create new nodes by pressing "+ NEW NODE" button
      - Rename nodes by left-clicking on an already selected node
 3. **Node Edit.** Main writing area. This is where the magic happens! Write dialogue, logic, and commands here.
+     - for help with writing Yarn scripts, see ["How to write in Yarn"](https://github.com/radiatoryang/merino/wiki/How-to-write-in-Yarn)
 4. **Playtest Preview.** When you playtest a node, Merino will use Yarn Spinner to display text and options here. (Note that Yarn commands will not be executed; this is just a preview.)
-     - the toolbar will tell you the current node you're playtesting; if you click on the "node: [nodeName]" button then Merino will display that node in the Node Edit pane
-     - to quit the playtest early, press the Stop button
-     - If your Yarn script has an error, the preview will fail. Look in the Console tab for information.
+     - Node [NODE_NAME] dropdown: displays current node, and lets you jump to any other node
+     - View Source button: opens the current node in the Node Edit pane
+     - AutoAdvance toggle: will automatically advance dialogue for you, but pause at choices
+     - CloseOnEnd toggle: if enabled, will end the playtest session if you reach the end of dialogue
+     - Close button: end the playtest session
+     - if your Yarn script has an error, the preview will fail. Look in the Console tab for information.
 
 ## tech support / troubleshooting
 this is free open-source software, so obviously, it's going to be buggy sometimes
