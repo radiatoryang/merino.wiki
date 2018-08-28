@@ -1,5 +1,5 @@
 ## Nodes and Lines
-Yarn files (files ending with `.yarn.txt`) are text files segmented into **nodes** (like _passages_ in Twine). Each **line** of the node is like a separate line of dialogue. The player reads one node at a time, one line at a time.
+Yarn files (files ending with `.yarn.txt`) are text files segmented into **nodes** (like _passages_ in Twine). Think of each _node_ like a scene, and each **line** of the node is like a separate line of dialogue. The player reads one node at a time, one line at a time.
 ```
 Robert: Hello world.
 Eddie: ... Who are you talking to?
