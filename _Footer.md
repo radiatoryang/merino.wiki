@@ -1,1 +1,1 @@
-- [Merino documentation home](https://github.com/radiatoryang/merino/wiki) // [How to write in Yarn](https://github.com/radiatoryang/merino/wiki/How-to-write-in-Yarn) // [Design philosophy](https://github.com/radiatoryang/merino/wiki/Merino's-design-philosophy)
+GO TO: [Merino documentation home](https://github.com/radiatoryang/merino/wiki) // [How to write in Yarn](https://github.com/radiatoryang/merino/wiki/How-to-write-in-Yarn) // [Design philosophy](https://github.com/radiatoryang/merino/wiki/Merino's-design-philosophy)
