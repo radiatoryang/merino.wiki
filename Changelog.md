@@ -1,3 +1,6 @@
+v0.3.4.1
+- unexpanded node children weren't getting exported, and hierarchy / parenting isn't saved yet anyway... for now, at least the order of your nodes will be preserved (see https://github.com/radiatoryang/merino/issues/3) 
+
 v0.3.4
 - syntax colors now editable in Editor Preferences > Merino (Yarn)
 - resizable sidebar (+ remembered and saved via EditorPrefs)
