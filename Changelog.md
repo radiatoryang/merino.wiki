@@ -1,5 +1,12 @@
 all releases and downloads are at https://github.com/radiatoryang/merino/releases
 
+v0.4, 8 September 2018
+- yarn compile errors now caught and visualized in the Merino node edit pane
+- when clicking "view node source" button when playtesting, Merino now does its best to scroll to that line in the script (but if it can't match that line text exactly, the scroll will fail)
+- added node hierarchy / parenting support (can save and load)... NOTE: this is, for now, a Merino-only feature, and is unsupported / probably stripped out if you try to save the same file in another Yarn editor... see issue #3 (see https://github.com/radiatoryang/merino/issues/3) 
+- misc UI tweaks (added bottom status bar with "playtest last edited node" button)
+- thanks to @charblar for improved node deletion confirmation + simple context menu (https://github.com/radiatoryang/merino/pull/8)
+
 v0.3.4.1, 31 August 2018
 - unexpanded node children weren't getting exported, and hierarchy / parenting isn't saved yet anyway... for now, at least the order of your nodes will be preserved (see https://github.com/radiatoryang/merino/issues/3) 
 
