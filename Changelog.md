@@ -1,3 +1,5 @@
+<img width=25% align=right src=https://raw.githubusercontent.com/radiatoryang/merino/master/merino05_demo.gif> 
+
 all releases and downloads are at https://github.com/radiatoryang/merino/releases
 
 v0.4, 8 September 2018
