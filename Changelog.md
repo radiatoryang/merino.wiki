@@ -2,6 +2,25 @@
 
 all releases and downloads are at https://github.com/radiatoryang/merino/releases
 
+v0.5, 14 October 2018
+- revamped UI (more similar to other Unity tabs)
+- added lots of icons
+- removed "Add New Node" button in sidebar... replaced with "Add New Node" as context menu item in TreeView, and "Add New Node" button in each node container's bottom bar
+- only show NoSort button if a sorting mode has been selected
+- mark changed files as dirty, and only reimport files that need re-importing (50% done, doesn't work for OnTreeChanged yet)
+- when no files are loaded, added more helpful screen and suggested actions
+- **new UX workflow: click LOAD FOLDER / LOAD FILE to load files for editing** (in response to [issue #11](https://github.com/radiatoryang/merino/issues/11) and [issue #3](https://github.com/radiatoryang/merino/issues/3) )
+- after some consideration, decided to never show folders in tree view (it clutters everything too much, especially when you have 2+ layers of subfolders... I also didn't want to deal with the user drag-and-dropping files between different folders, that's what the Project tab is for!)
+- make file nodes undraggable
+- selecting file node = shows data / TextAsset reference
+- add "New Yarn File" to Project tab's Create context menu / Asset > Create menu
+- deleting file nodes in TreeView = unloading them
+- don't let DragAndDrop nodes end without a file parent (or on root node)... see HandleDragAndDrop
+- drag and drop triggers autosave (if autosave is enabled!) via OnTreeChanged event
+- SAVE AS button is now more of a CREATE NEW FILE button
+- NEW NODE button is fixed for multi-file support, adds a new node based on the last node you viewed / edited
+- added SanitizeRichText, replaces angle-brackets with look-alike characters in the syntax highlight overlay (fixes issue [issue #15](https://github.com/radiatoryang/merino/issues/15) )
+
 v0.4, 8 September 2018
 - yarn compile errors now caught and visualized in the Merino node edit pane
 - when clicking "view node source" button when playtesting, Merino now does its best to scroll to that line in the script (but if it can't match that line text exactly, the scroll will fail)
