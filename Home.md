@@ -6,6 +6,7 @@ Yarn is a narrative scripting language inspired by [Twine](http://twinery.org/).
 
 - **NEW TO ALL THIS?** learn [how to write in Yarn](https://github.com/radiatoryang/merino/wiki/How-to-write-in-Yarn)
 - **WHY USE MERINO?** read [Merino's design philosophy](https://github.com/radiatoryang/merino/wiki/Merino's-design-philosophy)
+- **FINISHED WRITING SOME YARN DIALOGUE, WANT TO SEE IT IN YOUR GAME?** I suggest starting by modding the [Yarn Spinner](https://github.com/thesecretlab/YarnSpinner) example scenes
 - **LOOKING FOR HELP WITH MERINO?** keep scrolling down...
 
 ## tech support / troubleshooting
