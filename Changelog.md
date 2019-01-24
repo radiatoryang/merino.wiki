@@ -2,6 +2,10 @@
 
 all releases and downloads are at https://github.com/radiatoryang/merino/releases
 
+v0.5.1, 23 January 2019
+- hotfix for issue #21 -- moved currentFiles and fileToNodeID and TreeViewState to the ScriptableObject (so that it survives window reloads?), and also have Merino Init() try searching for ScriptableObject via instance ID (I don't know why that's better, if at all, but might as well try it, I can't reproduce the bug either lol)
+- potential workaround for issue #19 -- added option to disable duplicate node title validation in Merino editor prefs... to disable, in Unity Editor go to ``Editor > Preferences > Merino``.
+
 v0.5, 14 October 2018
 - revamped UI (more similar to other Unity tabs)
 - added lots of icons
