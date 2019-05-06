@@ -2,6 +2,16 @@
 
 all releases and downloads are at https://github.com/radiatoryang/merino/releases
 
+v0.5.3, 5 May 2019
+- hotfix for Unity 2019.1, where TextArea had wrong font size... thanks for bug report and fix, Richard Pieterse!
+- fix for [issue #26](https://github.com/radiatoryang/merino/issues/26), added user configurable line endings... Merino now defaults to `\n` though, to preserve compatibility with Yarn Editor
+- merged in standalone playtesting editor window from develop branch... thanks, Addie!
+- merged in basic word counter
+- merged in experimental spaces-as-tabs tab replacement support [issue #20](https://github.com/radiatoryang/merino/issues/20)... since tabs currently have a width of 16 (!!!) and I can't actually change that behavior, there's this terrible hack; enable it in Merino preferences (in Unity: `Edit > Preferences > Merino`)
+
+v0.5.2, 7 March 2019
+- hotfix for [issue #25](https://github.com/radiatoryang/merino/issues/25) file loading issues on MacOS
+
 v0.5.1, 23 January 2019
 - hotfix for issue #21 -- moved currentFiles and fileToNodeID and TreeViewState to the ScriptableObject (so that it survives window reloads?), and also have Merino Init() try searching for ScriptableObject via instance ID (I don't know why that's better, if at all, but might as well try it, I can't reproduce the bug either lol)
 - potential workaround for issue #19 -- added option to disable duplicate node title validation in Merino editor prefs... to disable, in Unity Editor go to ``Editor > Preferences > Merino``.
