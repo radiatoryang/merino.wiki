@@ -2,6 +2,15 @@
 
 all releases and downloads are at https://github.com/radiatoryang/merino/releases
 
+v0.5.4, 9 July 2019
+- fixed [issue #23](https://github.com/radiatoryang/merino/issues/23) (font path in MerinoStyles.cs wasn't getting updated with folder move)
+- fixed [issue #28](https://github.com/radiatoryang/merino/issues/28) (Merino lets you delete all nodes from a file but then refuses to load an empty file? that makes no sense, so now Merino will load empty files OK)
+- fixed a bug with filenames on MacOS when creating a new .yarn.txt file
+- fixed some file handling for when a file gets deleted or moved out of project folder
+- creating new nodes now adds the new node to your selection
+- fixed icons so that they work again? maybe?
+- updated base project to Unity 2019.1.8f1
+
 v0.5.3, 5 May 2019
 - hotfix for Unity 2019.1, where TextArea had wrong font size... thanks for bug report and fix, Richard Pieterse!
 - fix for [issue #26](https://github.com/radiatoryang/merino/issues/26), added user configurable line endings... Merino now defaults to `\n` though, to preserve compatibility with Yarn Editor
