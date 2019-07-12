@@ -2,6 +2,9 @@
 
 all releases and downloads are at https://github.com/radiatoryang/merino/releases
 
+v0.5.5, 12 July 2019
+- fixed [issue #31](https://github.com/radiatoryang/merino/issues/31) (null reference error when ``right-click > add node`` on a node with no children)... basically created this bug with v0.5.4, oops sorry my bad
+
 v0.5.4, 9 July 2019
 - fixed [issue #23](https://github.com/radiatoryang/merino/issues/23) (font path in MerinoStyles.cs wasn't getting updated with folder move)
 - fixed [issue #28](https://github.com/radiatoryang/merino/issues/28) (Merino lets you delete all nodes from a file but then refuses to load an empty file? that makes no sense, so now Merino will load empty files OK)
