@@ -18,7 +18,7 @@ Do you want cookies or candy?
 ## Shortcut Options
 You can also make players choose an option by putting ``->`` before each option. This is called a **shortcut option**.
 
-When you indent (press `[TAB]`) after a shortcut option, those indented lines become a response / branch of dialogue. This is faster and more convenient than creating another node, which is why we call it a shortcut option.
+When you indent (type 4 spaces or press `[TAB]`) after a shortcut option, those indented lines become a response / branch of dialogue. This is faster and more convenient than creating another node, which is why we call it a shortcut option.
 
 You can also nest another set of options after each option. Notice how picking "I choose cookies" will lead the player to another set of options, "Fresh baked cookies" and "Chocolate chip cookies":
 ```
