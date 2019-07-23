@@ -2,6 +2,13 @@
 
 all releases and downloads are at https://github.com/radiatoryang/merino/releases
 
+v0.6.0, 23 July 2019
+- New feature Node Map; you can now create and connect nodes visually, and even visualize links between nodes across different files… thanks Addie Lombardo @charblar for doing all the foundation / most of the work on this feature
+- New feature PlaytestScope, which lets you playtest with all nodes from “All Files” loaded into Merino, or load only nodes in the “Same File”, or playtest just the single “Node Only”... this is good for when you have a bunch of files with standardized node names (e.g. every NPC in your game has a “Start” node) that would conflict with each other if you tried to play them all at once
+- Improved playtest error messages to try to guess filenames better
+- Fixed [issue #24](https://github.com/radiatoryang/merino/issues/24), where play mode unloads files from Merino (but only under certain conditions) because we weren’t marking the ScriptableObject as dirty… and now we are!
+- Removed giant Yarn Spinner .PSD files from _complete.unitypackage, to shave off 10 MB
+
 v0.5.5, 12 July 2019
 - fixed [issue #31](https://github.com/radiatoryang/merino/issues/31) (null reference error when ``right-click > add node`` on a node with no children)... basically created this bug with v0.5.4, oops sorry my bad
 
