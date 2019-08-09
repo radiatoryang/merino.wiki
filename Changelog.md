@@ -7,7 +7,7 @@ v0.6.0, 23 July 2019
 - New feature PlaytestScope, which lets you playtest with all nodes from “All Files” loaded into Merino, or load only nodes in the “Same File”, or playtest just the single “Node Only”... this is good for when you have a bunch of files with standardized node names (e.g. every NPC in your game has a “Start” node) that would conflict with each other if you tried to play them all at once
 - Improved playtest error messages to try to guess filenames better
 - Fixed [issue #24](https://github.com/radiatoryang/merino/issues/24), where play mode unloads files from Merino (but only under certain conditions) because we weren’t marking the ScriptableObject as dirty… and now we are!
-- Certain characters (and whitespace) are now "reserved" / forbidden for use in node titles, because these characters cause undefined or strange behaviors in Yarn Spinner... see https://github.com/thesecretlab/YarnSpinner/issues/168
+- Certain characters (and whitespace) are now "reserved" / forbidden for use in node titles, because these characters cause undefined or strange behaviors in Yarn Spinner. Merino automatically strips these characters when you edit the node title. See https://github.com/thesecretlab/YarnSpinner/issues/168 for more about this.
 - Removed giant Yarn Spinner .PSD files from _complete.unitypackage, to shave off 10 MB
 
 v0.5.5, 12 July 2019
